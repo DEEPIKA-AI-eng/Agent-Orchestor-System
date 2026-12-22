@@ -1,5 +1,3 @@
-daily_push.py
-push_state.json
 .env
 .env.*
 !.env.example
