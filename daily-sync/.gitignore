@@ -1,0 +1,8 @@
+daily_push.py
+push_state.json
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
